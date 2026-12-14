@@ -1,66 +1,23 @@
-# Quizora — CAIP Certification v9
+# Quizora v16 — English interface
 
-Version destinée aux sessions de formation CAIP.
+Five courses and nine quizzes. All original question banks are preserved. The interface, course and quiz metadata, topic labels, results and PDF report headings are in English. Questions, answer options and explanations retain their original languages.
 
-## Fonctionnement pédagogique
-
-- Deux quiz CAIP de 40 questions chacun.
-- Le participant saisit son nom et son adresse e-mail.
-- Pendant le quiz, aucune bonne réponse, aucune correction et aucun score ne sont affichés.
-- La réponse choisie est seulement mise en évidence de manière neutre avant de passer à la question suivante.
-- À la fin du quiz, l'application affiche le score final, le pourcentage, les résultats par thématique et la correction détaillée de toutes les questions.
-- Un rapport PDF complet peut être téléchargé avec le score, les réponses du participant, les réponses attendues et les explications.
-
-## Test local
+## Run locally
 
 ```bash
 python -m http.server 8080
 ```
 
-Puis ouvrir :
+Open http://localhost:8080/ in a browser.
 
-- `http://localhost:8080/?formation=caip`
-- `http://localhost:8080/?quiz=caip-quiz-complet-1`
-- `http://localhost:8080/?quiz=caip-quiz-complet-2`
+## Deploy to Azure Static Web Apps
 
-## Version
+Copy the contents of this archive into the existing repository root. Preserve the existing `.github` workflow and Azure configuration. Commit to the deployment branch. No build or API is required.
 
-Application : 9.0.0
+All existing course and quiz URL identifiers are unchanged.
 
+## Privacy and quiz behavior
 
-## Version 10
-Ajout de la formation INAR « État de l’art sur l’Intelligence Artificielle » avec un quiz Introduction à l’IA de 20 questions. Les réponses et corrections restent masquées pendant le quiz et sont affichées uniquement dans le rapport final et le PDF.
+Participant details and answers stay in browser memory. Answers are locked after selection; scores and explanations are displayed only after completion. The individual PDF is generated locally. Question banks are publicly accessible on a static host; this is not a secure examination system.
 
-
-## Version 12 — Microsoft PL-300
-- Nouvelle formation « Design and manage analytics solutions using Power BI (Microsoft PL-300) ».
-- Quiz 01 : 20 questions, réponses et explications détaillées, fichier `data/pl300/fondamentaux-power-bi.json`.
-- Quiz 02 et 03 affichés « À venir » et non cliquables, aucune question fictive.
-- Les quiz existants CAIP, Spark et INAR sont conservés ; correction uniquement en fin de questionnaire et rapport PDF.
-- Liens : `?formation=pl300` et `?quiz=pl300-quiz-01`.
-- Déploiement Azure Static Web Apps : racine `/`, aucun build nécessaire.
-
-## Version 13 — Microsoft PL-300, Quiz 02
-- Quiz 02 activé : 20 questions issues du document fourni, réponses et explications détaillées.
-- Fichier `data/pl300/modelisation-dax.json`.
-- Quiz 03 toujours à venir.
-- Lien : `?quiz=pl300-quiz-02`.
-- Aucune correction pendant le quiz ; rapport final et PDF conservés.
-
-## Version 14 — Quiz 03 PL-300
-
-Le troisième quiz de la formation PL-300 est actif (20 QCM et corrigés détaillés).
-
-- Formation : `?formation=pl300`
-- Quiz 03 : `?quiz=pl300-quiz-03`
-- Banque : `data/pl300/rapports-visualisations.json`
-
-Les bonnes réponses sont présentées seulement après la fin du quiz, avec rapport PDF.
-
-## Version 15
-
-- Microsoft Certified: Azure AI Apps and Agents Developer Associate — 30 questions en anglais.
-- Formation : `?formation=azure-ai`
-- Quiz : `?quiz=azure-ai-quiz-01`
-- Banque : `data/azure-ai/fundamentals-foundry.json`
-- Toutes les banques précédentes sont conservées.
+Version: 16.0.0

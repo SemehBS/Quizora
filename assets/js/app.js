@@ -1,4 +1,4 @@
-const APP_VERSION = "15.0.0";
+const APP_VERSION = "16.0.0";
 const catalog = {
   "azure-ai-quiz-01": "data/azure-ai/fundamentals-foundry.json",
   "caip-quiz-complet-1": "data/caip/quiz-complet-1.json",
@@ -22,85 +22,163 @@ const formations = {
   "azure-ai": {
     kicker: "Microsoft Azure • AI Apps and Agents",
     title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
-    description: "Quiz de 30 questions en anglais : AI workloads, Microsoft Foundry, agents, outils de développement et IA responsable.",
+    description: "30 questions in English: AI workloads, Microsoft Foundry, agents, developer tools and responsible AI.",
     className: "inar",
     image: "assets/images/formations/inar.svg",
-    imageAlt: "Illustration intelligence artificielle",
+    imageAlt: "Artificial intelligence illustration",
     quizzes: [{ id: "azure-ai-quiz-01", kicker: "Quiz 01 • 30 questions", title: "Quiz 01 — AI Fundamentals and Microsoft Foundry", description: "AI workloads, Foundry resources and projects, agents, tools, SDKs and responsible AI." }]
   },
   caip: {
-    kicker: "Intelligence artificielle",
-    title: "Professionnel certifié en intelligence artificielle (CAIP) — PECB",
-    description: "Deux quiz complets de 40 questions pour réviser l'ensemble des domaines couverts par la formation CAIP.",
+    kicker: "Artificial intelligence",
+    title: "Certified Artificial Intelligence Professional (CAIP) — PECB",
+    description: "Two comprehensive 40-question quizzes covering all CAIP training domains.",
     className: "caip",
     image: "assets/images/formations/caip.png",
-    imageAlt: "Illustration Intelligence artificielle",
+    imageAlt: "Artificial intelligence illustration",
     quizzes: [
       {
         id: "caip-quiz-complet-1",
-        kicker: "Quiz complet 1 • 40 questions",
-        title: "CAIP — Évaluation complète 1",
-        description: "Fondamentaux de l'IA, données, machine learning, NLP, deep learning, IA générative, vision, robotique, sécurité, éthique et gouvernance."
+        kicker: "Comprehensive quiz 1 • 40 questions",
+        title: "CAIP — Comprehensive assessment 1",
+        description: "AI fundamentals, data, machine learning, NLP, deep learning, generative AI, vision, robotics, security, ethics and governance."
       },
       {
         id: "caip-quiz-complet-2",
-        kicker: "Quiz complet 2 • 40 questions",
-        title: "CAIP — Évaluation complète 2",
-        description: "Deuxième série complète et complémentaire couvrant les mêmes grands domaines de compétence du programme CAIP."
+        kicker: "Comprehensive quiz 2 • 40 questions",
+        title: "CAIP — Comprehensive assessment 2",
+        description: "A second comprehensive set covering the same core CAIP competency domains."
       }
     ]
   },
   pl300: {
     kicker: "Microsoft Power BI • PL-300",
     title: "Design and manage analytics solutions using Power BI (Microsoft PL-300)",
-    description: "Parcours de trois quiz : préparation des données, modélisation et visualisation, puis gestion des solutions analytiques.",
+    description: "Three quizzes covering data preparation, semantic modeling, DAX, report design and visualization.",
     className: "pl300",
     image: "assets/images/formations/powerbi.svg",
-    imageAlt: "Illustration Power BI",
+    imageAlt: "Power BI illustration",
     quizzes: [
-      { id: "pl300-quiz-01", kicker: "Quiz 01 • 20 questions", title: "Quiz 01 : Fondamentaux de Power BI et préparation des données", description: "Rôles, outils, Microsoft Fabric, Importation, DirectQuery, Power Query et transformations." },
-      { id: "pl300-quiz-02", kicker: "Quiz 02 • 20 questions", title: "Quiz 02 : Modélisation sémantique, DAX et calculs visuels", description: "Relations, paramètres, DAX, contexte de filtre, intelligence temporelle et calculs visuels." },
-      { id: "pl300-quiz-03", kicker: "Quiz 03 • 20 questions", title: "Quiz 03 : Conception des rapports, visualisations et filtres Power BI", description: "Structure des rapports, mise en page, accessibilité, choix des visualisations, filtres et segments." }
+      { id: "pl300-quiz-01", kicker: "Quiz 01 • 20 questions", title: "Quiz 01: Power BI Fundamentals and Data Preparation", description: "Roles, tools, Microsoft Fabric, Import mode, DirectQuery, Power Query and transformations." },
+      { id: "pl300-quiz-02", kicker: "Quiz 02 • 20 questions", title: "Quiz 02: Semantic Modeling, DAX and Visual Calculations", description: "Relationships, parameters, DAX, filter context, time intelligence and visual calculations." },
+      { id: "pl300-quiz-03", kicker: "Quiz 03 • 20 questions", title: "Quiz 03: Power BI Report Design, Visualizations and Filters", description: "Report structure, layout, accessibility, visual selection, filters and slicers." }
     ]
   },
   inar: {
-    kicker: "Intelligence artificielle — État de l’art",
-    title: "État de l’art sur l’Intelligence Artificielle (IA) : concepts, enjeux, technologies et stratégies pour les entreprises",
-    description: "Quiz de 20 questions consacré à l’introduction à l’IA : concepts, familles, Machine Learning, Deep Learning, LLM, multimodalité et RAG.",
+    kicker: "Artificial Intelligence — State of the Art",
+    title: "State of the Art in Artificial Intelligence (AI): Concepts, Challenges, Technologies and Business Strategies",
+    description: "Two quizzes covering AI fundamentals, machine learning, deep learning, LLMs, multimodality and RAG.",
     className: "inar",
     image: "assets/images/formations/inar.svg",
-    imageAlt: "Illustration Intelligence artificielle",
+    imageAlt: "Artificial intelligence illustration",
     quizzes: [
       {
         id: "inar-fondamentaux-ia",
         kicker: "Quiz 01 • 20 questions",
-        title: "Quiz 01 : Les fondamentaux de l’IA",
-        description: "Définitions, usages, histoire, types d’IA et approches symbolique, connexionniste et hybride."
+        title: "Quiz 01: AI Fundamentals",
+        description: "Definitions, applications, history, AI types, and symbolic, connectionist and hybrid approaches."
       },
       {
         id: "inar-introduction-ia",
-        kicker: "Introduction à l’IA • 20 questions",
-        title: "Introduction à l’Intelligence Artificielle",
-        description: "Des origines de l’IA aux LLM : IA faible et forte, familles d’IA, Machine Learning, Deep Learning, Transformers, entraînement, multimodalité et RAG."
+        kicker: "Introduction to AI • 20 questions",
+        title: "Introduction to Artificial Intelligence",
+        description: "From the origins of AI to LLMs: narrow and general AI, AI families, machine learning, deep learning, Transformers, training, multimodality and RAG."
       }
     ]
   },
   spark: {
     kicker: "Big Data",
-    title: "Apache Spark : Programmer avec Apache Spark — Databricks",
-    description: "Évaluez vos compétences sur Apache Spark, ses concepts clés et le développement d'applications distribuées.",
+    title: "Apache Spark : Programming with Apache Spark — Databricks",
+    description: "Assess your Apache Spark skills, core concepts and distributed application development.",
     className: "spark",
     image: "assets/images/formations/spark.png",
-    imageAlt: "Illustration Apache Spark",
+    imageAlt: "Apache Spark illustration",
     quizzes: [
       {
         id: "spark-general",
-        kicker: "Quiz Apache Spark",
-        title: "Programmer avec Apache Spark",
-        description: "Architecture Spark, DataFrames, transformations, actions, partitions et traitement distribué."
+        kicker: "Apache Spark Quiz",
+        title: "Programming with Apache Spark",
+        description: "Spark architecture, DataFrames, transformations, actions, partitions and distributed processing."
       }
     ]
   }
+};
+
+const englishQuizMetadata = {
+  "caip-quiz-complet-1": [
+    "CAIP — Comprehensive Quiz 1",
+    "40 review questions covering the main topics from CAIP Days 1–4."
+  ],
+  "caip-quiz-complet-2": [
+    "CAIP — Comprehensive Quiz 2",
+    "40 additional review questions covering the main topics from CAIP Days 1–4."
+  ],
+  "spark-general": [
+    "Apache Spark: Programming with Apache Spark — Databricks",
+    "Practice quiz on Spark, DataFrames, transformations, actions and distributed processing."
+  ],
+  "inar-introduction-ia": [
+    "State of the Art in AI — Introduction to Artificial Intelligence",
+    "20 questions on AI, its families, machine learning, deep learning, LLMs, multimodality and RAG."
+  ],
+  "inar-fondamentaux-ia": [
+    "Quiz 01: AI Fundamentals",
+    "20 questions on AI definitions, applications, history, deployment conditions, AI types and symbolic and connectionist approaches."
+  ],
+  "pl300-quiz-01": [
+    "Quiz 01: Power BI Fundamentals and Data Preparation",
+    "Roles, analytics, Power BI Desktop and Service, Microsoft Fabric, data connections, Power Query and transformations."
+  ],
+  "pl300-quiz-02": [
+    "Quiz 02: Semantic Modeling, DAX and Visual Calculations",
+    "Relationships, parameters, DAX measures, filter context, time intelligence and visual calculations."
+  ],
+  "pl300-quiz-03": [
+    "Quiz 03: Power BI Report Design, Visualizations and Filters",
+    "Report design, visual selection, layout, accessibility, filters and slicers."
+  ]
+};
+const englishCategories = {
+  "Vision par ordinateur": "Computer Vision",
+  "Apprentissage non supervisé": "Unsupervised Learning",
+  "Flux de travail ML": "ML Workflow",
+  "Apprentissage supervisé": "Supervised Learning",
+  "IA générative et vision": "Generative AI and Vision",
+  "Fondamentaux de l'IA": "AI Fundamentals",
+  "Apprentissage avancé": "Advanced Learning",
+  "NLP moderne et LLM": "Modern NLP and LLMs",
+  "Science des données": "Data Science",
+  "Robotique, sécurité et gouvernance": "Robotics, Security and Governance",
+  "IA générative, vision et robotique": "Generative AI, Vision and Robotics",
+  "Sécurité, éthique et gouvernance": "Security, Ethics and Governance",
+  "Analyse et visualisation des données": "Data Analysis and Visualization",
+  "NLP classique": "Traditional NLP",
+  "Apprentissage automatique": "Machine Learning",
+  "Entraînement et adaptation": "Training and Adaptation",
+  "Introduction à l’IA": "Introduction to AI",
+  "Familles d’IA": "AI Families",
+  "Concepts clés": "Key Concepts",
+  "Multimodalité": "Multimodality",
+  "Histoire et évolution": "History and Evolution",
+  "Types d’IA et résultats attendus": "AI Types and Expected Outcomes",
+  "Définition et usages de l’IA": "AI Definition and Applications",
+  "Conditions de déploiement": "Deployment Conditions",
+  "Approches symbolique et connexionniste": "Symbolic and Connectionist Approaches",
+  "Repères historiques": "Historical Milestones",
+  "Architecture Spark": "Spark Architecture",
+  "Exécution distribuée": "Distributed Execution",
+  "Optimisation": "Optimization",
+  "Évaluation paresseuse": "Lazy Evaluation",
+  "Contexte de filtre": "Filter Context",
+  "Configuration du modèle sémantique": "Semantic Model Configuration",
+  "Intelligence temporelle": "Time Intelligence",
+  "Calculs visuels": "Visual Calculations",
+  "Calculs DAX": "DAX Calculations",
+  "Nettoyage et transformation": "Cleaning and Transformation",
+  "Connexion, stockage et profilage": "Connection, Storage and Profiling",
+  "Fondamentaux de Power BI": "Power BI Fundamentals",
+  "Choix des visualisations": "Visual Selection",
+  "Structure et conception des rapports": "Report Structure and Design",
+  "Filtres et segments": "Filters and Slicers"
 };
 
 const state = {
@@ -135,7 +213,7 @@ function selectedFormationId() {
 }
 
 async function init() {
-  console.info(`Quizora ${APP_VERSION} chargé`);
+  console.info(`Quizora ${APP_VERSION} loaded`);
   $("current-year").textContent = new Date().getFullYear();
 
   const requestedQuiz = params().get("quiz");
@@ -165,26 +243,29 @@ async function init() {
 async function loadQuiz(quizId) {
   try {
     const response = await fetch(catalog[quizId], { cache: "no-store" });
-    if (!response.ok) throw new Error("Impossible de charger la banque de questions.");
+    if (!response.ok) throw new Error("Unable to load the question bank.");
     state.quiz = await response.json();
+    const localized = englishQuizMetadata[quizId];
+    if (localized) [state.quiz.title, state.quiz.description] = localized;
+    state.quiz.questions = state.quiz.questions.map(q => ({ ...q, category: englishCategories[q.category] || q.category }));
 
     $("formation-picker").classList.add("hidden");
     $("formation-title").textContent = state.quiz.title;
     $("formation-description").textContent = `${state.quiz.description} • ${state.quiz.questions.length} questions`;
-    $("selected-training-summary").textContent = `Quiz sélectionné : ${state.quiz.title}`;
+    $("selected-training-summary").textContent = `Selected quiz: ${state.quiz.title}`;
     $("participant-form").classList.remove("hidden");
     $("privacy-note").classList.add("hidden");
     $("load-error").classList.add("hidden");
   } catch (error) {
-    $("formation-title").textContent = "Erreur de chargement";
-    $("load-error").textContent = "Lancez l'application depuis un serveur web (voir README.md). Détail : " + error.message;
+    $("formation-title").textContent = "Loading error";
+    $("load-error").textContent = "Run the application from a web server (see README.md). Details: " + error.message;
     $("load-error").classList.remove("hidden");
   }
 }
 
 function showFormationPicker() {
-  $("formation-title").textContent = "Choisissez une formation";
-  $("formation-description").textContent = "Sélectionnez une formation pour accéder à ses quiz et à ses banques de questions.";
+  $("formation-title").textContent = "Choose a course";
+  $("formation-description").textContent = "Select a course to access its quizzes and question banks.";
   $("participant-form").classList.add("hidden");
 
   const picker = $("formation-picker");
@@ -197,7 +278,7 @@ function showFormationPicker() {
         <span class="training-kicker">${escapeHtml(meta.kicker)}</span>
         <h2 class="training-title">${escapeHtml(meta.title)}</h2>
         <span class="training-description">${escapeHtml(meta.description)}</span>
-        <span class="quiz-count">${meta.quizzes.filter(q => q.id).length} ${meta.quizzes.filter(q => q.id).length > 1 ? "quiz disponible(s)" : "quiz disponible"}${meta.quizzes.some(q => !q.id) ? " • autres quiz à venir" : ""}</span>
+        <span class="quiz-count">${meta.quizzes.filter(q => q.id).length} ${meta.quizzes.filter(q => q.id).length > 1 ? "quizzes available" : "quiz available"}${meta.quizzes.some(q => !q.id) ? " • more quizzes coming soon" : ""}</span>
       </span>
       <span class="training-arrow" aria-hidden="true">→</span>
     </a>
@@ -209,12 +290,12 @@ function showFormationPicker() {
 function showQuizPicker(formationId) {
   const formation = formations[formationId];
   $("formation-title").textContent = formation.title;
-  $("formation-description").textContent = `${formation.quizzes.filter(q => q.id).length} quiz disponible(s) sur ${formation.quizzes.length} — les autres seront ajoutés prochainement.`;
+  $("formation-description").textContent = `${formation.quizzes.filter(q => q.id).length} of ${formation.quizzes.length} quizzes available`;
   $("participant-form").classList.add("hidden");
 
   const picker = $("formation-picker");
   picker.innerHTML = `
-    <a class="back-link" href="${window.location.pathname}">← Toutes les formations</a>
+    <a class="back-link" href="${window.location.pathname}">← All courses</a>
     ${formation.quizzes.map((quiz, index) => `
       <${quiz.id ? "a" : "div"} class="quiz-choice-card ${formation.className} ${quiz.id ? "" : "quiz-coming-soon"}" ${quiz.id ? `href="?quiz=${encodeURIComponent(quiz.id)}"` : `aria-disabled="true"`}>
         <span class="quiz-number">${String(index + 1).padStart(2, "0")}</span>
@@ -223,7 +304,7 @@ function showQuizPicker(formationId) {
           <h2 class="training-title">${escapeHtml(quiz.title)}</h2>
           <span class="training-description">${escapeHtml(quiz.description)}</span>
         </span>
-        <span class="training-arrow" aria-hidden="true">${quiz.id ? "→" : "Bientôt"}</span>
+        <span class="training-arrow" aria-hidden="true">${quiz.id ? "→" : "Coming soon"}</span>
       </${quiz.id ? "a" : "div"}>
     `).join("")}
   `;
@@ -244,14 +325,14 @@ function startQuiz() {
   error.textContent = "";
 
   if (!name) {
-    error.textContent = "Veuillez saisir votre nom ou identifiant.";
+    error.textContent = "Please enter your name or ID.";
     error.classList.remove("hidden");
     nameInput.focus();
     return;
   }
 
   if (!email || !emailInput.checkValidity()) {
-    error.textContent = "Veuillez saisir une adresse e-mail valide.";
+    error.textContent = "Please enter a valid email address.";
     error.classList.remove("hidden");
     emailInput.focus();
     return;
@@ -274,7 +355,7 @@ function renderQuestion() {
   $("next-btn").classList.add("hidden");
   const q = state.quiz.questions[state.current];
   $("progress-text").textContent = `Question ${state.current + 1} / ${state.quiz.questions.length}`;
-  $("answer-progress").textContent = `Réponses enregistrées : ${state.answers.length} / ${state.quiz.questions.length}`;
+  $("answer-progress").textContent = `Answers recorded: ${state.answers.length} / ${state.quiz.questions.length}`;
   $("progress-bar").style.width = `${(state.current / state.quiz.questions.length) * 100}%`;
   $("question-category").textContent = q.category || "Question";
   $("question-text").textContent = q.question;
@@ -306,8 +387,8 @@ function chooseAnswer(index) {
     if (i === index) btn.classList.add("selected");
   });
 
-  $("answer-progress").textContent = `Réponses enregistrées : ${state.answers.length} / ${state.quiz.questions.length}`;
-  $("next-btn").textContent = state.current === state.quiz.questions.length - 1 ? "Terminer le quiz" : "Question suivante";
+  $("answer-progress").textContent = `Answers recorded: ${state.answers.length} / ${state.quiz.questions.length}`;
+  $("next-btn").textContent = state.current === state.quiz.questions.length - 1 ? "Finish quiz" : "Next question";
   $("next-btn").classList.remove("hidden");
 }
 
@@ -323,7 +404,7 @@ function nextQuestion() {
 function categoryStats() {
   const stats = new Map();
   state.quiz.questions.forEach((q, i) => {
-    const category = q.category || "Autre";
+    const category = q.category || "Other";
     if (!stats.has(category)) stats.set(category, { total: 0, correct: 0 });
     const item = stats.get(category);
     item.total += 1;
@@ -344,15 +425,15 @@ function showResult() {
   const percent = Math.round((state.score / total) * 100);
   $("participant-result").textContent = `${state.participant} — ${state.quiz.title}`;
   $("final-score").textContent = `${state.score} / ${total}`;
-  $("final-message").textContent = `${percent}% de bonnes réponses. ${messageFor(percent)}`;
+  $("final-message").textContent = `${percent}% correct answers. ${messageFor(percent)}`;
   $("result-meta").innerHTML = `
-    <span><strong>Participant :</strong> ${escapeHtml(state.participant)}</span>
-    <span><strong>E-mail :</strong> ${escapeHtml(state.email)}</span>
-    <span><strong>Date :</strong> ${escapeHtml(formatDateTime(state.completedAt))}</span>
+    <span><strong>Participant:</strong> ${escapeHtml(state.participant)}</span>
+    <span><strong>Email:</strong> ${escapeHtml(state.email)}</span>
+    <span><strong>Date:</strong> ${escapeHtml(formatDateTime(state.completedAt))}</span>
   `;
 
   $("theme-breakdown").innerHTML = `
-    <h2>Résultats par thématique</h2>
+    <h2>Results by topic</h2>
     <div class="theme-grid">
       ${categoryStats().map(item => `
         <div class="theme-stat">
@@ -365,24 +446,24 @@ function showResult() {
   $("pdf-error").classList.add("hidden");
 
   const review = $("review");
-  review.innerHTML = "<h2>Correction détaillée</h2>";
+  review.innerHTML = "<h2>Detailed answer review</h2>";
   state.quiz.questions.forEach((q, i) => {
     const a = state.answers[i];
     const div = document.createElement("div");
     div.className = "review-item";
     div.innerHTML = `
       <h3>${i + 1}. ${escapeHtml(q.question)}</h3>
-      <p class="${a.correct ? "review-ok" : "review-ko"}">${a.correct ? "✓ Bonne réponse" : "✗ À revoir"}</p>
-      <p><strong>Votre réponse :</strong> ${escapeHtml(q.options[a.chosenIndex])}</p>
-      <p><strong>Réponse attendue :</strong> ${escapeHtml(q.options[q.correctIndex])}</p>
-      <p><strong>Correction :</strong> ${escapeHtml(q.correction)}</p>`;
+      <p class="${a.correct ? "review-ok" : "review-ko"}">${a.correct ? "✓ Correct answer" : "✗ Incorrect answer"}</p>
+      <p><strong>Your answer:</strong> ${escapeHtml(q.options[a.chosenIndex])}</p>
+      <p><strong>Correct answer:</strong> ${escapeHtml(q.options[q.correctIndex])}</p>
+      <p><strong>Explanation:</strong> ${escapeHtml(q.correction)}</p>`;
     review.appendChild(div);
   });
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function formatDateTime(date) {
-  return new Intl.DateTimeFormat("fr-FR", {
+  return new Intl.DateTimeFormat("en-GB", {
     dateStyle: "long",
     timeStyle: "short"
   }).format(date);
@@ -510,34 +591,34 @@ function buildResultPdf() {
     if (commands.length) pages.push(commands.join("\n"));
     commands = [];
     y = 790;
-    commands.push(`BT /F2 9 Tf ${left} 815 Td ${pdfHex("Quizora - Rapport de résultats")} Tj ET`);
+    commands.push(`BT /F2 9 Tf ${left} 815 Td ${pdfHex("Quizora - Results report")} Tj ET`);
     commands.push(`BT /F1 8 Tf 440 815 Td ${pdfHex(`Page ${pages.length + 1}`)} Tj ET`);
   }
 
   newPage();
   textLine("QUIZORA", { font: "F2", size: 18, gapAfter: 4 });
-  textLine("Rapport individuel de résultats", { font: "F2", size: 14, gapAfter: 10 });
-  wrapped(`Formation / quiz : ${state.quiz.title}`, { font: "F2", size: 10.5, gapAfter: 3, maxChars: 82 });
-  wrapped(`Participant : ${state.participant}`, { size: 10 });
-  wrapped(`Adresse e-mail : ${state.email}`, { size: 10 });
-  wrapped(`Date : ${formatDateTime(completedAt)}`, { size: 10, gapAfter: 5 });
-  textLine(`Score final : ${state.score} / ${total} (${percent} %)`, { font: "F2", size: 13, gapAfter: 3 });
+  textLine("Individual results report", { font: "F2", size: 14, gapAfter: 10 });
+  wrapped(`Course / quiz: ${state.quiz.title}`, { font: "F2", size: 10.5, gapAfter: 3, maxChars: 82 });
+  wrapped(`Participant: ${state.participant}`, { size: 10 });
+  wrapped(`Email address: ${state.email}`, { size: 10 });
+  wrapped(`Date: ${formatDateTime(completedAt)}`, { size: 10, gapAfter: 5 });
+  textLine(`Final score: ${state.score} / ${total} (${percent} %)`, { font: "F2", size: 13, gapAfter: 3 });
   wrapped(messageFor(percent), { size: 10, gapAfter: 8 });
-  textLine("Résultats par thématique", { font: "F2", size: 12, gapAfter: 4 });
+  textLine("Results by topic", { font: "F2", size: 12, gapAfter: 4 });
   categoryStats().forEach(item => {
     wrapped(`${item.category} : ${item.correct} / ${item.total} (${item.percent} %)`, { size: 9.2, indent: 8, maxChars: 86 });
   });
   y -= 5;
-  textLine("Détail des réponses", { font: "F2", size: 13, gapAfter: 7 });
+  textLine("Detailed answers", { font: "F2", size: 13, gapAfter: 7 });
 
   state.quiz.questions.forEach((q, i) => {
     const answer = state.answers[i];
     if (y < 150) newPage();
     wrapped(`${i + 1}. ${q.question}`, { font: "F2", size: 10, maxChars: 84, gapAfter: 2 });
-    textLine(answer.correct ? "Résultat : Bonne réponse" : "Résultat : À revoir", { font: "F2", size: 9.5 });
-    wrapped(`Votre réponse : ${q.options[answer.chosenIndex]}`, { size: 9.2, indent: 10, maxChars: 88 });
-    wrapped(`Réponse attendue : ${q.options[q.correctIndex]}`, { size: 9.2, indent: 10, maxChars: 88 });
-    wrapped(`Correction : ${q.correction}`, { size: 9.2, indent: 10, maxChars: 88, gapAfter: 8 });
+    textLine(answer.correct ? "Result: Correct answer" : "Result: Incorrect answer", { font: "F2", size: 9.5 });
+    wrapped(`Your answer: ${q.options[answer.chosenIndex]}`, { size: 9.2, indent: 10, maxChars: 88 });
+    wrapped(`Correct answer: ${q.options[q.correctIndex]}`, { size: 9.2, indent: 10, maxChars: 88 });
+    wrapped(`Explanation: ${q.correction}`, { size: 9.2, indent: 10, maxChars: 88, gapAfter: 8 });
   });
 
   if (commands.length) pages.push(commands.join("\n"));
@@ -551,7 +632,7 @@ function downloadResultPdf() {
 
   try {
     if (!state.quiz || state.answers.length !== state.quiz.questions.length) {
-      throw new Error("Le quiz doit être terminé avant de générer le rapport.");
+      throw new Error("Complete the quiz before generating the report.");
     }
 
     const pdfBytes = buildResultPdf();
@@ -569,15 +650,15 @@ function downloadResultPdf() {
     setTimeout(() => URL.revokeObjectURL(url), 1500);
   } catch (err) {
     console.error(err);
-    error.textContent = `Impossible de générer le PDF : ${err.message}`;
+    error.textContent = `Unable to generate the PDF: ${err.message}`;
     error.classList.remove("hidden");
   }
 }
 
 function messageFor(percent) {
-  if (percent >= 80) return "Très bonne maîtrise des notions abordées.";
-  if (percent >= 60) return "Bon niveau, avec quelques points à consolider.";
-  return "Plusieurs notions méritent une révision avant de poursuivre.";
+  if (percent >= 80) return "Excellent understanding of the topics covered.";
+  if (percent >= 60) return "Good understanding, with a few areas to strengthen.";
+  return "Review several topics before moving on.";
 }
 
 function escapeHtml(value) {

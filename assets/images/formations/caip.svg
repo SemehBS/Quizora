@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">Intelligence artificielle</title>
-  <desc id="desc">Illustration générique d'une puce d'intelligence artificielle.</desc>
+  <title id="title">Artificial intelligence</title>
+  <desc id="desc">Generic artificial intelligence chip illustration.</desc>
   <rect width="512" height="512" rx="96" fill="#eef4ff"/>
   <g fill="none" stroke="#2563eb" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
     <rect x="136" y="136" width="240" height="240" rx="42"/>
