@@ -1,0 +1,396 @@
+{
+  "title": "Quiz 01 — AI Fundamentals and Microsoft Foundry",
+  "description": "AI workloads, Microsoft Foundry, agents, developer tools and responsible AI.",
+  "questions": [
+    {
+      "id": "azure-ai-001-01",
+      "category": "AI workloads",
+      "question": "Which AI workload focuses on understanding and analyzing human language in text, such as detecting sentiment or extracting key phrases?",
+      "options": [
+        "Computer Vision",
+        "Text and Language",
+        "Machine Learning",
+        "Computer Speech"
+      ],
+      "correctIndex": 1,
+      "correction": "Text and Language workloads help applications understand and work with human language. Typical tasks are sentiment analysis, key phrase extraction, translation and question answering."
+    },
+    {
+      "id": "azure-ai-001-02",
+      "category": "AI workloads",
+      "question": "A company wants to build a voice assistant that listens to users and answers aloud. Which workload does this scenario mainly involve?",
+      "options": [
+        "Information Extraction",
+        "Computer Vision",
+        "Computer Speech",
+        "Text and Language"
+      ],
+      "correctIndex": 2,
+      "correction": "Computer Speech turns speech into text and text into speech. This is exactly what a voice assistant needs."
+    },
+    {
+      "id": "azure-ai-001-03",
+      "category": "AI workloads",
+      "question": "A retailer wants to read the fields of thousands of scanned invoices and store them in a database. Which workload fits best?",
+      "options": [
+        "Information Extraction",
+        "Computer Speech",
+        "Generative AI",
+        "Machine Learning"
+      ],
+      "correctIndex": 0,
+      "correction": "Information Extraction turns unstructured content, such as documents and forms, into structured data."
+    },
+    {
+      "id": "azure-ai-001-04",
+      "category": "AI workloads",
+      "question": "Which workload is the foundation of AI, using algorithms that learn patterns from data to make predictions and decisions?",
+      "options": [
+        "Computer Speech",
+        "Computer Vision",
+        "Text and Language",
+        "Machine Learning"
+      ],
+      "correctIndex": 3,
+      "correction": "Machine Learning sits underneath the other workloads. Models learn patterns from data instead of following fixed rules."
+    },
+    {
+      "id": "azure-ai-001-05",
+      "category": "Foundry Tools",
+      "question": "Which Foundry Tool would you use to read and extract data from complex documents such as forms and receipts?",
+      "options": [
+        "Azure Speech",
+        "Azure Translator",
+        "Azure Document Intelligence",
+        "Azure Language"
+      ],
+      "correctIndex": 2,
+      "correction": "Azure Document Intelligence in Foundry Tools handles complex document processing and extraction. Slide 12 lists it for this purpose."
+    },
+    {
+      "id": "azure-ai-001-06",
+      "category": "Responsible AI",
+      "question": "Which responsible AI principle says that the people who design and deploy AI systems remain responsible for how those systems operate?",
+      "options": [
+        "Fairness",
+        "Inclusiveness",
+        "Transparency",
+        "Accountability"
+      ],
+      "correctIndex": 3,
+      "correction": "Accountability means humans stay in control of AI systems and answer for their behavior. This is one of the six principles on slide 14."
+    },
+    {
+      "id": "azure-ai-001-07",
+      "category": "AI workloads",
+      "question": "Which AI workload turns spoken audio into text and text into speech?",
+      "options": [
+        "Computer Vision",
+        "Computer Speech",
+        "Information Extraction",
+        "Machine Learning"
+      ],
+      "correctIndex": 1,
+      "correction": "This is the definition of Computer Speech: speech recognition and speech synthesis."
+    },
+    {
+      "id": "azure-ai-001-08",
+      "category": "AI workloads",
+      "question": "Which workload interprets images and video?",
+      "options": [
+        "Text and Language",
+        "Computer Vision",
+        "Computer Speech",
+        "Generative AI"
+      ],
+      "correctIndex": 1,
+      "correction": "Computer Vision lets applications describe scenes, detect objects and read text inside images."
+    },
+    {
+      "id": "azure-ai-001-09",
+      "category": "AI workloads",
+      "question": "Which workload turns unstructured documents, forms and contracts into structured data?",
+      "options": [
+        "Information Extraction",
+        "Computer Speech",
+        "Machine Learning",
+        "Text and Language"
+      ],
+      "correctIndex": 0,
+      "correction": "Information Extraction produces structured data that you can search and use, often to ground AI in your own data."
+    },
+    {
+      "id": "azure-ai-001-10",
+      "category": "AI workloads",
+      "question": "Which workload creates new content, such as text or code, from a prompt?",
+      "options": [
+        "Computer Vision",
+        "Machine Learning",
+        "Generative AI",
+        "Computer Speech"
+      ],
+      "correctIndex": 2,
+      "correction": "Generative AI creates new content from a prompt. Agents go further and take actions."
+    },
+    {
+      "id": "azure-ai-001-11",
+      "category": "AI workloads",
+      "question": "Which workload uses algorithms that learn patterns from data to make predictions?",
+      "options": [
+        "Machine Learning",
+        "Computer Speech",
+        "Information Extraction",
+        "Text and Language"
+      ],
+      "correctIndex": 0,
+      "correction": "Learning from data to predict or decide is the core of Machine Learning."
+    },
+    {
+      "id": "azure-ai-001-12",
+      "category": "Microsoft Foundry and agents",
+      "question": "In one sentence, what is Microsoft Foundry?",
+      "options": [
+        "A database engine",
+        "A unified platform for AI apps and agents",
+        "A code editor",
+        "A virtual machine service"
+      ],
+      "correctIndex": 1,
+      "correction": "Slide 11 describes it as \"A unified platform for AI apps and agents\"."
+    },
+    {
+      "id": "azure-ai-001-13",
+      "category": "Microsoft Foundry and agents",
+      "question": "What do Foundry resources in Azure provide?",
+      "options": [
+        "Only user interfaces",
+        "Compute, storage, model delivery and other services",
+        "Only billing reports",
+        "Only security policies"
+      ],
+      "correctIndex": 1,
+      "correction": "The resource is the outer layer that provides compute, storage, model delivery and other services."
+    },
+    {
+      "id": "azure-ai-001-14",
+      "category": "Microsoft Foundry and agents",
+      "question": "What is a Foundry project?",
+      "options": [
+        "A pricing plan",
+        "An isolated work environment for app and agent development",
+        "A type of AI model",
+        "An Azure subscription"
+      ],
+      "correctIndex": 1,
+      "correction": "Projects are isolated work environments, so teams and solutions can work separately."
+    },
+    {
+      "id": "azure-ai-001-15",
+      "category": "Microsoft Foundry and agents",
+      "question": "Which of these is NOT one of the four things you work with in a Foundry project?",
+      "options": [
+        "Models",
+        "Agents",
+        "Tools",
+        "Invoices"
+      ],
+      "correctIndex": 3,
+      "correction": "The four building blocks are Models, Agents, Tools and Knowledge."
+    },
+    {
+      "id": "azure-ai-001-16",
+      "category": "Microsoft Foundry and agents",
+      "question": "In a Foundry project, what do you use \"Knowledge\" for?",
+      "options": [
+        "To manage data source access so agents have the information they need",
+        "To store billing data",
+        "To deploy virtual machines",
+        "To write unit tests"
+      ],
+      "correctIndex": 0,
+      "correction": "Knowledge manages access to data sources, so agents have the information they need to act."
+    },
+    {
+      "id": "azure-ai-001-17",
+      "category": "Microsoft Foundry and agents",
+      "question": "What do you use \"Tools\" for in a Foundry project?",
+      "options": [
+        "To connect agents to tools so they can perform actions and access information",
+        "To train hardware",
+        "To manage licenses",
+        "To translate slides"
+      ],
+      "correctIndex": 0,
+      "correction": "Tools let agents act and access information beyond their model."
+    },
+    {
+      "id": "azure-ai-001-18",
+      "category": "Foundry Tools",
+      "question": "Which Foundry Tool provides speech recognition and synthesis?",
+      "options": [
+        "Azure Language",
+        "Azure Speech",
+        "Azure Translator",
+        "Azure Document Intelligence"
+      ],
+      "correctIndex": 1,
+      "correction": "Azure Speech in Foundry Tools handles speech recognition and synthesis."
+    },
+    {
+      "id": "azure-ai-001-19",
+      "category": "Foundry Tools",
+      "question": "Which Foundry Tool provides multilingual text and document translation?",
+      "options": [
+        "Azure Translator",
+        "Azure Speech",
+        "Azure Content Understanding",
+        "Azure Language"
+      ],
+      "correctIndex": 0,
+      "correction": "Azure Translator is dedicated to multilingual translation of text and documents."
+    },
+    {
+      "id": "azure-ai-001-20",
+      "category": "Foundry Tools",
+      "question": "Which Foundry Tool provides multimodal content analysis?",
+      "options": [
+        "Azure Language",
+        "Azure Speech",
+        "Azure Content Understanding",
+        "Azure Translator"
+      ],
+      "correctIndex": 2,
+      "correction": "Azure Content Understanding analyzes several kinds of content (multimodal)."
+    },
+    {
+      "id": "azure-ai-001-21",
+      "category": "Foundry Tools",
+      "question": "Which Foundry Tool is used for natural language processing and text analysis?",
+      "options": [
+        "Azure Speech",
+        "Azure Language",
+        "Azure Translator",
+        "Azure Document Intelligence"
+      ],
+      "correctIndex": 1,
+      "correction": "Azure Language covers natural language processing and text analysis."
+    },
+    {
+      "id": "azure-ai-001-22",
+      "category": "Developer tools and SDKs",
+      "question": "Which development environment is listed among the main developer tools?",
+      "options": [
+        "Microsoft Visual Studio Code",
+        "Notepad",
+        "Microsoft Paint",
+        "Excel"
+      ],
+      "correctIndex": 0,
+      "correction": "Slide 13 lists VS Code, with the Microsoft Foundry Toolkit extension and GitHub Copilot."
+    },
+    {
+      "id": "azure-ai-001-23",
+      "category": "Developer tools and SDKs",
+      "question": "Which of these is listed as an SDK on the slide?",
+      "options": [
+        "Microsoft Foundry SDK",
+        "Excel SDK",
+        "Outlook SDK",
+        "Teams Rooms SDK"
+      ],
+      "correctIndex": 0,
+      "correction": "The SDKs listed are the Microsoft Foundry SDK, the OpenAI SDK and the Foundry Tools SDKs."
+    },
+    {
+      "id": "azure-ai-001-24",
+      "category": "Responsible AI",
+      "question": "How many principles of responsible AI does the course present?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "correction": "The six principles are Fairness, Reliability & Safety, Privacy & Security, Inclusiveness, Transparency and Accountability."
+    },
+    {
+      "id": "azure-ai-001-25",
+      "category": "Responsible AI",
+      "question": "Which principle says people should understand how AI systems work and what their limits are?",
+      "options": [
+        "Fairness",
+        "Transparency",
+        "Accountability",
+        "Inclusiveness"
+      ],
+      "correctIndex": 1,
+      "correction": "Transparency is about understanding how a system works, its limits and when you are interacting with AI."
+    },
+    {
+      "id": "azure-ai-001-26",
+      "category": "Microsoft Foundry and agents",
+      "question": "Which web portal should you use to work with assets in a Microsoft Foundry project?",
+      "options": [
+        "The Azure portal",
+        "Microsoft Copilot",
+        "The Microsoft Foundry portal",
+        "GitHub"
+      ],
+      "correctIndex": 2,
+      "correction": "Assets in a Foundry project are managed in the Microsoft Foundry portal. This matches the knowledge check on slide 15."
+    },
+    {
+      "id": "azure-ai-001-27",
+      "category": "Foundry Tools",
+      "question": "Which component of Microsoft Foundry provides pre-built services for common AI tasks?",
+      "options": [
+        "Foundry Tools",
+        "Foundry Models",
+        "Foundry IQ",
+        "Azure Monitor"
+      ],
+      "correctIndex": 0,
+      "correction": "Foundry Tools provide pre-built services for common AI tasks. This is the second question of the knowledge check on slide 15."
+    },
+    {
+      "id": "azure-ai-001-28",
+      "category": "Developer tools and SDKs",
+      "question": "Which tool in Visual Studio Code helps you write code faster by suggesting and generating code as you work? (slide 13)",
+      "options": [
+        "Microsoft Foundry Toolkit Extension",
+        "GitHub Copilot",
+        "Azure CLI",
+        "Python extension only"
+      ],
+      "correctIndex": 1,
+      "correction": "GitHub Copilot is the AI pair programmer listed among the developer tools. The Microsoft Foundry Toolkit extension is used to work with Foundry from the editor."
+    },
+    {
+      "id": "azure-ai-001-29",
+      "category": "Responsible AI",
+      "question": "Which responsible AI principle states that AI systems should not affect similar groups of people in different ways? (slide 14)",
+      "options": [
+        "Reliability & Safety",
+        "Privacy & Security",
+        "Fairness",
+        "Inclusiveness"
+      ],
+      "correctIndex": 2,
+      "correction": "Fairness means that similar groups should be treated similarly, for example when screening job applications or approving loans."
+    },
+    {
+      "id": "azure-ai-001-30",
+      "category": "Microsoft Foundry and agents",
+      "question": "A chatbot answers questions, calls a search tool and then books a meeting on behalf of the user. Which Foundry project element does this scenario mainly illustrate? (slides 8 et 11)",
+      "options": [
+        "Models only",
+        "Agents using tools",
+        "Knowledge only",
+        "A Foundry resource"
+      ],
+      "correctIndex": 1,
+      "correction": "Agents use models for language and reasoning, and tools let them perform actions and access information. Booking a meeting is an action performed through a tool."
+    }
+  ]
+}

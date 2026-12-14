@@ -1,5 +1,6 @@
-const APP_VERSION = "14.0.0";
+const APP_VERSION = "15.0.0";
 const catalog = {
+  "azure-ai-quiz-01": "data/azure-ai/fundamentals-foundry.json",
   "caip-quiz-complet-1": "data/caip/quiz-complet-1.json",
   "caip-quiz-complet-2": "data/caip/quiz-complet-2.json",
   "spark-general": "data/spark/questions.json",
@@ -18,6 +19,15 @@ const quizAliases = {
 };
 
 const formations = {
+  "azure-ai": {
+    kicker: "Microsoft Azure • AI Apps and Agents",
+    title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+    description: "Quiz de 30 questions en anglais : AI workloads, Microsoft Foundry, agents, outils de développement et IA responsable.",
+    className: "inar",
+    image: "assets/images/formations/inar.svg",
+    imageAlt: "Illustration intelligence artificielle",
+    quizzes: [{ id: "azure-ai-quiz-01", kicker: "Quiz 01 • 30 questions", title: "Quiz 01 — AI Fundamentals and Microsoft Foundry", description: "AI workloads, Foundry resources and projects, agents, tools, SDKs and responsible AI." }]
+  },
   caip: {
     kicker: "Intelligence artificielle",
     title: "Professionnel certifié en intelligence artificielle (CAIP) — PECB",

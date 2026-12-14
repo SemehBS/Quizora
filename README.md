@@ -56,3 +56,11 @@ Le troisième quiz de la formation PL-300 est actif (20 QCM et corrigés détail
 - Banque : `data/pl300/rapports-visualisations.json`
 
 Les bonnes réponses sont présentées seulement après la fin du quiz, avec rapport PDF.
+
+## Version 15
+
+- Microsoft Certified: Azure AI Apps and Agents Developer Associate — 30 questions en anglais.
+- Formation : `?formation=azure-ai`
+- Quiz : `?quiz=azure-ai-quiz-01`
+- Banque : `data/azure-ai/fundamentals-foundry.json`
+- Toutes les banques précédentes sont conservées.
