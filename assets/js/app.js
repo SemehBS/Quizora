@@ -1,6 +1,7 @@
-const APP_VERSION = "16.0.0";
+const APP_VERSION = "17.0.0";
 const catalog = {
   "azure-ai-quiz-01": "data/azure-ai/fundamentals-foundry.json",
+  "azure-ai-quiz-02": "data/azure-ai/optimization-agents.json",
   "caip-quiz-complet-1": "data/caip/quiz-complet-1.json",
   "caip-quiz-complet-2": "data/caip/quiz-complet-2.json",
   "spark-general": "data/spark/questions.json",
@@ -22,11 +23,12 @@ const formations = {
   "azure-ai": {
     kicker: "Microsoft Azure • AI Apps and Agents",
     title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
-    description: "30 questions in English: AI workloads, Microsoft Foundry, agents, developer tools and responsible AI.",
+    description: "Two 30-question quizzes in English covering AI fundamentals, Microsoft Foundry, model optimization, responsible AI and agents.",
     className: "inar",
     image: "assets/images/formations/inar.svg",
     imageAlt: "Artificial intelligence illustration",
-    quizzes: [{ id: "azure-ai-quiz-01", kicker: "Quiz 01 • 30 questions", title: "Quiz 01 — AI Fundamentals and Microsoft Foundry", description: "AI workloads, Foundry resources and projects, agents, tools, SDKs and responsible AI." }]
+    quizzes: [{ id: "azure-ai-quiz-01", kicker: "Quiz 01 • 30 questions", title: "Quiz 01 — AI Fundamentals and Microsoft Foundry", description: "AI workloads, Foundry resources and projects, agents, tools, SDKs and responsible AI." },
+      { id: "azure-ai-quiz-02", kicker: "Quiz 02 • 30 questions", title: "Quiz 02 — Model Optimization, Responsible AI and AI Agents", description: "Prompt engineering, RAG, fine-tuning, responsible AI, Foundry Agent Service, custom tools, MCP and Foundry IQ." }]
   },
   caip: {
     kicker: "Artificial intelligence",

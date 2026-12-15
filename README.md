@@ -1,6 +1,6 @@
-# Quizora v16 — English interface
+# Quizora v17 — English interface
 
-Five courses and nine quizzes. All original question banks are preserved. The interface, course and quiz metadata, topic labels, results and PDF report headings are in English. Questions, answer options and explanations retain their original languages.
+Five courses and ten quizzes. All original question banks are preserved. The interface, course and quiz metadata, topic labels, results and PDF report headings are in English. Questions, answer options and explanations retain their original languages.
 
 ## Run locally
 
@@ -20,4 +20,4 @@ All existing course and quiz URL identifiers are unchanged.
 
 Participant details and answers stay in browser memory. Answers are locked after selection; scores and explanations are displayed only after completion. The individual PDF is generated locally. Question banks are publicly accessible on a static host; this is not a secure examination system.
 
-Version: 16.0.0
+Version: 17.0.0

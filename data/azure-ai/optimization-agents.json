@@ -1,0 +1,398 @@
+{
+  "id": "azure-ai-quiz-02",
+  "title": "Quiz 02 — Model Optimization, Responsible AI and AI Agents",
+  "description": "Prompt engineering, RAG, fine-tuning, responsible AI, Foundry Agent Service, custom tools, MCP and Foundry IQ.",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "azure-ai-002-01",
+      "category": "Optimizing model performance",
+      "question": "A model gives wrong answers because it doesn't know your company's data. Which strategy should you use first?",
+      "options": [
+        "Fine-tuning",
+        "RAG",
+        "A longer system message",
+        "A bigger model"
+      ],
+      "correctIndex": 1,
+      "correction": "The model lacks knowledge, which is context optimization. RAG adds relevant search results to the prompt."
+    },
+    {
+      "id": "azure-ai-002-02",
+      "category": "Optimizing model performance",
+      "question": "A model's answers are correct but inconsistent in tone and format. What does this call for?",
+      "options": [
+        "Model optimization (prompting, fine-tuning)",
+        "Context optimization only",
+        "A new vector index",
+        "More tools"
+      ],
+      "correctIndex": 0,
+      "correction": "This is about how the model needs to act, not what it needs to know."
+    },
+    {
+      "id": "azure-ai-002-03",
+      "category": "Optimizing model performance",
+      "question": "Which optimization strategy usually has the lowest cost?",
+      "options": [
+        "Fine-tuning",
+        "RAG",
+        "Prompt engineering",
+        "Combined strategies"
+      ],
+      "correctIndex": 2,
+      "correction": "RAG adds storage and index costs. Fine-tuning usually costs the most because of training compute."
+    },
+    {
+      "id": "azure-ai-002-04",
+      "category": "Optimizing model performance",
+      "question": "In the \"format template\" prompt pattern, what do you specify?",
+      "options": [
+        "The model's training data",
+        "The structure of the expected output",
+        "The deployment type",
+        "The vector index"
+      ],
+      "correctIndex": 1,
+      "correction": "For example, the hotel prompt asks for name, location, star rating and price range."
+    },
+    {
+      "id": "azure-ai-002-05",
+      "category": "Optimizing model performance",
+      "question": "Which pattern asks the model to reason \"step by step\"?",
+      "options": [
+        "Few-shot",
+        "Format template",
+        "Chain-of-thought",
+        "Fine-tuning"
+      ],
+      "correctIndex": 2,
+      "correction": "The family-of-four hotel example asks the model to consider room size, amenities, location and price in turn."
+    },
+    {
+      "id": "azure-ai-002-06",
+      "category": "Optimizing model performance",
+      "question": "Which pattern gives the model labeled examples before asking it to classify a new input?",
+      "options": [
+        "Few-shot learning",
+        "Chain-of-thought",
+        "System message",
+        "RAG"
+      ],
+      "correctIndex": 0,
+      "correction": "The examples show the expected categories without any additional training."
+    },
+    {
+      "id": "azure-ai-002-07",
+      "category": "Optimizing model performance",
+      "question": "In the RAG pattern, what are the three steps in order?",
+      "options": [
+        "Generate, retrieve, augment",
+        "Retrieve, augment, generate",
+        "Augment, generate, retrieve",
+        "Retrieve, generate, augment"
+      ],
+      "correctIndex": 1,
+      "correction": "Retrieve grounding data from the user input, augment the prompt with it, then generate a contextualized response."
+    },
+    {
+      "id": "azure-ai-002-08",
+      "category": "Optimizing model performance",
+      "question": "What is fine-tuning mainly used for?",
+      "options": [
+        "Teaching the model new facts",
+        "Making the model consistent in tone and style",
+        "Reducing latency",
+        "Searching documents"
+      ],
+      "correctIndex": 1,
+      "correction": "Fine-tuning trains on example prompts and responses. For knowledge, use RAG."
+    },
+    {
+      "id": "azure-ai-002-09",
+      "category": "Responsible AI",
+      "question": "What are the four steps for planning a responsible generative AI solution?",
+      "options": [
+        "Build, test, deploy, monitor",
+        "Map, measure, mitigate, manage",
+        "Plan, train, fine-tune, ship",
+        "Detect, block, log, report"
+      ],
+      "correctIndex": 1,
+      "correction": "Map harms, measure them in outputs, mitigate them in layers, and manage the solution operationally."
+    },
+    {
+      "id": "azure-ai-002-10",
+      "category": "Responsible AI",
+      "question": "Your company's HR agent must answer only from internal policy documents. It must show where each answer comes from and avoid guessing. Which instruction best achieves this?",
+      "options": [
+        "\"You are a helpful HR assistant. Answer as best you can.\"",
+        "\"ALWAYS search the knowledge base first, NEVER answer from your own knowledge, ALWAYS include citations. If nothing is found, say so and refer the user to HR.\"",
+        "\"Use your training data first, and search the knowledge base only if unsure.\"",
+        "\"Answer quickly, and add sources only when asked.\""
+      ],
+      "correctIndex": 1,
+      "correction": "Option B is the only one that covers all three behaviors from slide 93: when to retrieve, how to cite, and what to do when unsure. The others allow guessing or leave out citations."
+    },
+    {
+      "id": "azure-ai-002-11",
+      "category": "Responsible AI",
+      "question": "Which guardrail addresses attempts to circumvent system rules, such as changing the system prompt?",
+      "options": [
+        "Groundedness",
+        "User prompt attacks",
+        "Spotlighting",
+        "PII"
+      ],
+      "correctIndex": 1,
+      "correction": "User prompt attack guardrails address attempts in user inputs to bypass system instructions."
+    },
+    {
+      "id": "azure-ai-002-12",
+      "category": "Responsible AI",
+      "question": "An attacker hides instructions in a document your app reads. What is this?",
+      "options": [
+        "A user prompt attack",
+        "An indirect attack",
+        "A protected material issue",
+        "A groundedness failure"
+      ],
+      "correctIndex": 1,
+      "correction": "Spotlighting gives extra protection against this when processing third-party documents."
+    },
+    {
+      "id": "azure-ai-002-13",
+      "category": "Agents with Foundry and VS Code",
+      "question": "An AI agent is made of which three building blocks?",
+      "options": [
+        "Model, database, API",
+        "LLM, instructions, tools",
+        "Prompt, index, SDK",
+        "Input, output, memory"
+      ],
+      "correctIndex": 1,
+      "correction": "The LLM provides reasoning, instructions define behavior, and tools enable actions and information access."
+    },
+    {
+      "id": "azure-ai-002-14",
+      "category": "Agents with Foundry and VS Code",
+      "question": "Which are the three kinds of tools available for agents?",
+      "options": [
+        "Retrieval, actions, memory",
+        "Search, billing, logs",
+        "Training, testing, deploying",
+        "APIs, SDKs, CLIs"
+      ],
+      "correctIndex": 0,
+      "correction": "Retrieval tools access information, action tools perform tasks, and memory tools support retaining or retrieving context."
+    },
+    {
+      "id": "azure-ai-002-15",
+      "category": "Agents with Foundry and VS Code",
+      "question": "Which is NOT a benefit of agents?",
+      "options": [
+        "24/7 availability",
+        "Scalability",
+        "Automation of routine tasks",
+        "Eliminating the need for instructions"
+      ],
+      "correctIndex": 3,
+      "correction": "The slide lists enhanced decision-making, 24/7 availability, automation of routine tasks and scalability."
+    },
+    {
+      "id": "azure-ai-002-16",
+      "category": "Agents with Foundry and VS Code",
+      "question": "In the typical development workflow, which step comes right after \"Add tools\"?",
+      "options": [
+        "Deploy to production",
+        "Test the agent in the playground",
+        "Create an AI agent",
+        "Integrate into applications"
+      ],
+      "correctIndex": 1,
+      "correction": "The order is: connect, create, configure instructions, add tools, test, iterate, deploy, integrate."
+    },
+    {
+      "id": "azure-ai-002-17",
+      "category": "Agents with Foundry and VS Code",
+      "question": "Which resource securely stores secrets and credentials for an agent?",
+      "options": [
+        "Azure Storage",
+        "Azure AI Search",
+        "Azure Key Vault",
+        "Azure Functions"
+      ],
+      "correctIndex": 2,
+      "correction": "Azure Key Vault is designed to securely store and control access to secrets and credentials."
+    },
+    {
+      "id": "azure-ai-002-18",
+      "category": "Agents with Foundry and VS Code",
+      "question": "Your team wants Git version control and local development for agent configurations. Which approach fits best?",
+      "options": [
+        "Foundry portal",
+        "Visual Studio Code",
+        "Neither",
+        "Only the Azure CLI"
+      ],
+      "correctIndex": 1,
+      "correction": "VS Code is developer-centric and Git-friendly. Many teams use both approaches."
+    },
+    {
+      "id": "azure-ai-002-19",
+      "category": "Agents with Foundry and VS Code",
+      "question": "What is the main benefit of Foundry Agent Service over building agents with standard APIs?",
+      "options": [
+        "More powerful models",
+        "No Azure subscription needed",
+        "It handles tool calling, state management and infrastructure automatically",
+        "It only works in the portal"
+      ],
+      "correctIndex": 2,
+      "correction": "The managed service handles agent orchestration, tool calling and state management, reducing infrastructure work."
+    },
+    {
+      "id": "azure-ai-002-20",
+      "category": "Agents with Foundry and VS Code",
+      "question": "How does Foundry Agent Service handle conversation state?",
+      "options": [
+        "Developers manage it manually",
+        "Through the Responses API, which automatically manages context",
+        "Local file storage",
+        "An external database"
+      ],
+      "correctIndex": 1,
+      "correction": "The Responses API supports maintaining conversation context across interactions."
+    },
+    {
+      "id": "azure-ai-002-21",
+      "category": "Custom tools",
+      "question": "In the ski resort weather example, what does the agent do after receiving the question?",
+      "options": [
+        "Answers from training data",
+        "Decides to call a tool that uses a weather API",
+        "Asks the user to search",
+        "Retrains itself"
+      ],
+      "correctIndex": 1,
+      "correction": "The tool returns the weather report and the agent informs the user."
+    },
+    {
+      "id": "azure-ai-002-22",
+      "category": "Custom tools",
+      "question": "Which custom tool option uses triggers and bindings?",
+      "options": [
+        "Custom function",
+        "Azure Functions",
+        "OpenAPI specification",
+        "Fine-tuning"
+      ],
+      "correctIndex": 1,
+      "correction": "Triggers decide when a function executes, and bindings simplify connections to data sources."
+    },
+    {
+      "id": "azure-ai-002-23",
+      "category": "Custom tools",
+      "question": "You need to integrate an OpenAPI 3.0-based web service. What should you do?",
+      "options": [
+        "Put the JSON schema in the instructions",
+        "Rewrite it as a hard-coded Python function",
+        "Add it as an OpenAPI specification tool in the agent definition",
+        "Fine-tune the model"
+      ],
+      "correctIndex": 2,
+      "correction": "An OpenAPI specification tool describes the service operations so the agent can invoke them."
+    },
+    {
+      "id": "azure-ai-002-24",
+      "category": "Model Context Protocol (MCP)",
+      "question": "What is the main benefit of MCP compared with manual integrations?",
+      "options": [
+        "You integrate once and agents can discover all the tools",
+        "It removes the need for LLMs",
+        "It trains the model",
+        "It stores secrets"
+      ],
+      "correctIndex": 0,
+      "correction": "Without MCP, each tool needs its own manual setup."
+    },
+    {
+      "id": "azure-ai-002-25",
+      "category": "Model Context Protocol (MCP)",
+      "question": "What does the MCP server do?",
+      "options": [
+        "Runs the agent",
+        "Manages networks between agents",
+        "Hosts tool definitions and makes them discoverable",
+        "Stores conversation history"
+      ],
+      "correctIndex": 2,
+      "correction": "An MCP server exposes tool definitions for clients to discover and invoke."
+    },
+    {
+      "id": "azure-ai-002-26",
+      "category": "Model Context Protocol (MCP)",
+      "question": "How does an MCP client retrieve the available tools?",
+      "options": [
+        "A static JSON file",
+        "session.list_tools()",
+        "A WebSocket subscription",
+        "@mcp.tool"
+      ],
+      "correctIndex": 1,
+      "correction": "@mcp.tool is used on the server to declare tools."
+    },
+    {
+      "id": "azure-ai-002-27",
+      "category": "Foundry IQ and RAG for agents",
+      "question": "What is the main advantage of RAG over a simple agent?",
+      "options": [
+        "It removes the need for LLMs",
+        "It grounds responses in current organizational information and gives source transparency",
+        "It retrains the model automatically",
+        "It reduces token costs to zero"
+      ],
+      "correctIndex": 1,
+      "correction": "RAG retrieves relevant organizational information to ground responses and can provide references to the sources used."
+    },
+    {
+      "id": "azure-ai-002-28",
+      "category": "Foundry IQ and RAG for agents",
+      "question": "Foundry IQ is best described as…",
+      "options": [
+        "A managed knowledge platform where you define knowledge bases once and connect many agents",
+        "A deployment type",
+        "A guardrail",
+        "A benchmark"
+      ],
+      "correctIndex": 0,
+      "correction": "Knowledge bases are auto-indexed, continuously synced and available to any authorized agent."
+    },
+    {
+      "id": "azure-ai-002-29",
+      "category": "Foundry IQ and RAG for agents",
+      "question": "Which data source gives real-time access to SharePoint content with Microsoft 365 governance?",
+      "options": [
+        "SharePoint (Indexed)",
+        "SharePoint (Remote)",
+        "Azure Blob Storage",
+        "OneLake"
+      ],
+      "correctIndex": 1,
+      "correction": "Indexed pre-processes content into Azure AI Search. Remote queries live."
+    },
+    {
+      "id": "azure-ai-002-30",
+      "category": "Foundry IQ and RAG for agents",
+      "question": "An agent calls an MCP server. What is the correct order of the steps on the client side?",
+      "options": [
+        "list_tools() → initialize session → wrap tools → register to agent",
+        "Initialize session → list_tools() → wrap each tool → register to agent",
+        "Wrap each tool → initialize session → register to agent → list_tools()",
+        "Register to agent → initialize session → list_tools() → wrap each tool"
+      ],
+      "correctIndex": 1,
+      "correction": "The client first opens a session with ClientSession(...). It then fetches the tools with session.list_tools(). Next it wraps each tool with session.call_tool into a FunctionTool, and finally registers it in the agent's toolset."
+    }
+  ]
+}
