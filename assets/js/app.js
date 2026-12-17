@@ -1,7 +1,8 @@
-const APP_VERSION = "17.0.0";
+const APP_VERSION = "18.0.0";
 const catalog = {
   "azure-ai-quiz-01": "data/azure-ai/fundamentals-foundry.json",
   "azure-ai-quiz-02": "data/azure-ai/optimization-agents.json",
+  "azure-ai-quiz-03": "data/azure-ai/mcp-orchestration-language.json",
   "caip-quiz-complet-1": "data/caip/quiz-complet-1.json",
   "caip-quiz-complet-2": "data/caip/quiz-complet-2.json",
   "spark-general": "data/spark/questions.json",
@@ -23,12 +24,13 @@ const formations = {
   "azure-ai": {
     kicker: "Microsoft Azure • AI Apps and Agents",
     title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
-    description: "Two 30-question quizzes in English covering AI fundamentals, Microsoft Foundry, model optimization, responsible AI and agents.",
+    description: "Three 30-question quizzes in English covering AI fundamentals, Microsoft Foundry, model optimization, responsible AI, agent tools, orchestration, Azure Language and speech.",
     className: "inar",
     image: "assets/images/formations/inar.svg",
     imageAlt: "Artificial intelligence illustration",
     quizzes: [{ id: "azure-ai-quiz-01", kicker: "Quiz 01 • 30 questions", title: "Quiz 01 — AI Fundamentals and Microsoft Foundry", description: "AI workloads, Foundry resources and projects, agents, tools, SDKs and responsible AI." },
-      { id: "azure-ai-quiz-02", kicker: "Quiz 02 • 30 questions", title: "Quiz 02 — Model Optimization, Responsible AI and AI Agents", description: "Prompt engineering, RAG, fine-tuning, responsible AI, Foundry Agent Service, custom tools, MCP and Foundry IQ." }]
+      { id: "azure-ai-quiz-02", kicker: "Quiz 02 • 30 questions", title: "Quiz 02 — Model Optimization, Responsible AI and AI Agents", description: "Prompt engineering, RAG, fine-tuning, responsible AI, Foundry Agent Service, custom tools, MCP and Foundry IQ." },
+      { id: "azure-ai-quiz-03", kicker: "Quiz 03 • 30 questions", title: "Quiz 03 — MCP, Knowledge-Enhanced Agents and Multi-Agent Orchestration", description: "MCP and agent tools, Foundry IQ and RAG, workflows, Microsoft Agent Framework, multi-agent orchestration, Azure Language and speech." }]
   },
   caip: {
     kicker: "Artificial intelligence",

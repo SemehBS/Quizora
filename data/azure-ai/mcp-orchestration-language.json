@@ -1,0 +1,398 @@
+{
+  "id": "azure-ai-quiz-03",
+  "title": "Quiz 03 — MCP, Knowledge-Enhanced Agents and Multi-Agent Orchestration",
+  "description": "MCP and agent tools, Foundry IQ and RAG, workflows, Microsoft Agent Framework, multi-agent orchestration, Azure Language and speech.",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "azure-ai-003-01",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "What main problem does the Model Context Protocol (MCP) solve for AI agents?",
+      "options": [
+        "Agents cannot call any external function.",
+        "Every tool needs its own manual integration, which becomes hard to maintain as tools and agents grow.",
+        "Language models cannot generate text without a protocol.",
+        "Agents cannot run in the cloud."
+      ],
+      "correctIndex": 1,
+      "correction": "MCP is an open standard that gives agents a common way to discover and use tools. Without it, each tool needs its own setup for every agent."
+    },
+    {
+      "id": "azure-ai-003-02",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "Which statement best describes an advantage of using an MCP server?",
+      "options": [
+        "Tools must be redeclared in every agent whenever they change.",
+        "Agents discover the tools exposed by the server, and newly added tools can be found without rewriting integration code.",
+        "Only one agent can ever connect to a given server.",
+        "Tools from different vendors cannot work together."
+      ],
+      "correctIndex": 1,
+      "correction": "The agent asks the server which tools exist, what they do and which parameters they need. The same connection can serve several agents, and a standard protocol lets tools from different teams work in the same way."
+    },
+    {
+      "id": "azure-ai-003-03",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "In Python, how do you expose a function as a tool from an MCP server?",
+      "options": [
+        "By decorating it with @mcp.tool",
+        "By saving it in a JSON file",
+        "By calling session.call_tool inside it",
+        "By renaming it with the prefix mcp_"
+      ],
+      "correctIndex": 0,
+      "correction": "The @mcp.tool decorator tells the server to expose the function as a tool, with its name, description and parameters, so any MCP client can discover it."
+    },
+    {
+      "id": "azure-ai-003-04",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "How does an MCP client retrieve the list of tools available on the server?",
+      "options": [
+        "By reading a static configuration file in the server directory",
+        "By calling session.list_tools() after initializing a session",
+        "By waiting for the server to push events over a WebSocket",
+        "By asking the language model to guess the tool names"
+      ],
+      "correctIndex": 1,
+      "correction": "After the client opens a session, session.list_tools() returns the current tool catalog: names, descriptions and input parameters."
+    },
+    {
+      "id": "azure-ai-003-05",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "After tools are fetched through an MCP client, how are they made usable by the agent?",
+      "options": [
+        "Each tool is wrapped in a function that calls session.call_tool. The functions are bundled into a FunctionTool and registered in the agent's toolset.",
+        "The tools are copied into the model's training data.",
+        "The agent opens a separate network connection for every user message.",
+        "The tools are converted into prompts and pasted into the user's question."
+      ],
+      "correctIndex": 0,
+      "correction": "To the agent, each wrapped tool is just a function. Behind the scenes, the call goes through the MCP client to the MCP server."
+    },
+    {
+      "id": "azure-ai-003-06",
+      "category": "Model Context Protocol (MCP) and agent tools",
+      "question": "Which built-in tool of an agent framework is designed to run Python code for calculations and data analysis?",
+      "options": [
+        "File search",
+        "Web search",
+        "Code interpreter",
+        "Conversation manager"
+      ],
+      "correctIndex": 2,
+      "correction": "Code interpreter runs Python code. File search analyzes documents and web search retrieves information from the internet. These built-in tools need no extra development."
+    },
+    {
+      "id": "azure-ai-003-07",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "Which limitation of a simple agent does Retrieval Augmented Generation (RAG) address by connecting it to live knowledge bases?",
+      "options": [
+        "The agent cannot produce any text.",
+        "The agent is unaware of anything after its training cutoff and so gives outdated answers.",
+        "The agent can only answer in one language.",
+        "The agent cannot use tools."
+      ],
+      "correctIndex": 1,
+      "correction": "Retrieving live documents keeps answers current. RAG also grounds answers in private organizational data and in verifiable sources."
+    },
+    {
+      "id": "azure-ai-003-08",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "Why does RAG reduce compliance risk compared with a simple agent?",
+      "options": [
+        "It removes the need for human review.",
+        "It lets the agent cite the exact document behind each response, so answers can be verified.",
+        "It automatically retrains the model whenever a document changes.",
+        "It hides the sources from the user."
+      ],
+      "correctIndex": 1,
+      "correction": "A simple agent can give confident answers with no verifiable source. A RAG-powered agent shows where its answer comes from. RAG does not retrain the model."
+    },
+    {
+      "id": "azure-ai-003-09",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "What is Foundry IQ?",
+      "options": [
+        "A managed knowledge platform in Microsoft Foundry where knowledge bases are defined once and can be connected to many agents",
+        "A tool that only translates documents",
+        "A local database that every team must build itself",
+        "A speech recognition model"
+      ],
+      "correctIndex": 0,
+      "correction": "Foundry IQ provides centrally managed, auto-indexed and continuously synced knowledge bases, accessible to any authorized agent. This prevents each team from rebuilding its own RAG pipeline."
+    },
+    {
+      "id": "azure-ai-003-10",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "Which data source gives an agent live access to SharePoint content while respecting Microsoft 365 governance and permissions?",
+      "options": [
+        "SharePoint (Indexed)",
+        "SharePoint (Remote)",
+        "Azure Blob Storage",
+        "Azure AI Search index"
+      ],
+      "correctIndex": 1,
+      "correction": "SharePoint (Remote) is a real-time source: it retrieves live content with no data copy. SharePoint (Indexed) pre-processes content into a search index instead."
+    },
+    {
+      "id": "azure-ai-003-11",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "A team wants to connect PDF and Word files stored in Azure Storage quickly, with no index to build. Which type of data source fits best?",
+      "options": [
+        "A direct source, such as Azure Blob Storage",
+        "A real-time Web source",
+        "A custom-built indexing pipeline for every file",
+        "An email connector"
+      ],
+      "correctIndex": 0,
+      "correction": "Direct sources need no index and give raw file access. Indexed sources are for best relevance and custom processing. Real-time sources are for freshness or permission-sensitive content."
+    },
+    {
+      "id": "azure-ai-003-12",
+      "category": "Knowledge-enhanced agents and RAG (Foundry IQ)",
+      "question": "Which three behaviors should effective retrieval instructions specify for a knowledge-grounded agent?",
+      "options": [
+        "The color theme, the font and the logo",
+        "When to retrieve, how to cite, and what to do when unsure",
+        "The model's training date, size and license",
+        "The user's name, location and age"
+      ],
+      "correctIndex": 1,
+      "correction": "Instructions should say to always search the knowledge base rather than rely on training data, how to attribute sources, and what fallback to use when the answer isn't found. A fallback is better than an invented answer."
+    },
+    {
+      "id": "azure-ai-003-13",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "Which Foundry workflow node type is used to invoke an AI agent?",
+      "options": [
+        "Agent node",
+        "Logic node",
+        "Data transformation node",
+        "Send message node"
+      ],
+      "correctIndex": 0,
+      "correction": "Some nodes invoke agents, while others evaluate conditions, manage data or communicate with users. Together they form the execution path."
+    },
+    {
+      "id": "azure-ai-003-14",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "In a workflow, which node type lets you process several items without duplicating nodes?",
+      "options": [
+        "If/Else node",
+        "For-Each node",
+        "Send message node",
+        "Start node"
+      ],
+      "correctIndex": 1,
+      "correction": "A For-Each node loops over a collection of items, so you don't have to copy the same nodes for each item."
+    },
+    {
+      "id": "azure-ai-003-15",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "Which workflow pattern pauses for human approval or input before continuing?",
+      "options": [
+        "Sequential",
+        "Group chat",
+        "Human-in-the-loop",
+        "Fan-out"
+      ],
+      "correctIndex": 2,
+      "correction": "Human-in-the-loop balances automation with oversight. Sequential runs steps in a fixed order, and group chat has several specialized agents collaborate dynamically."
+    },
+    {
+      "id": "azure-ai-003-16",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "Which edge type sends a single message to several executors simultaneously?",
+      "options": [
+        "Direct",
+        "Conditional",
+        "Fan-out",
+        "Fan-in"
+      ],
+      "correctIndex": 2,
+      "correction": "Fan-out broadcasts one message to multiple executors. Fan-in does the reverse and combines messages from several executors into one step."
+    },
+    {
+      "id": "azure-ai-003-17",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "Which component of Microsoft Agent Framework manages conversation state across multiple interactions, using typed message roles?",
+      "options": [
+        "Conversation management, including a persistent session",
+        "Built-in tools",
+        "Chat providers",
+        "Function tools"
+      ],
+      "correctIndex": 0,
+      "correction": "Conversation management provides a structured message system and a session that keeps context between interactions. Chat providers abstract the AI services. Function tools extend agents with custom functions."
+    },
+    {
+      "id": "azure-ai-003-18",
+      "category": "Workflows and Microsoft Agent Framework",
+      "question": "Which description matches the steps to create an agent with Microsoft Agent Framework?",
+      "options": [
+        "Create a project, add its connection string, set up credentials, connect a client, then create an agent with instructions and tools.",
+        "Train a model from scratch, then publish it as an agent.",
+        "Write a workflow, then delete the credentials.",
+        "Create the agent first, then the project."
+      ],
+      "correctIndex": 0,
+      "correction": "The client gives the agent access to the model, the instructions define its role and behavior, and the tools add capabilities. A Foundry project is the foundation for everything else."
+    },
+    {
+      "id": "azure-ai-003-19",
+      "category": "Multi-agent orchestration patterns",
+      "question": "Which orchestration pattern is best when several independent agents can work simultaneously and their results are merged at the end?",
+      "options": [
+        "Concurrent orchestration",
+        "Sequential orchestration",
+        "Handoff orchestration",
+        "Magentic orchestration"
+      ],
+      "correctIndex": 0,
+      "correction": "Concurrent orchestration runs tasks in parallel and is optimized for speed. It only works if the tasks don't depend on each other."
+    },
+    {
+      "id": "azure-ai-003-20",
+      "category": "Multi-agent orchestration patterns",
+      "question": "A pipeline collects data, then analyzes it, then generates a response. Each step needs the previous step's output. Which pattern fits best?",
+      "options": [
+        "Concurrent",
+        "Group chat",
+        "Sequential",
+        "Magentic"
+      ],
+      "correctIndex": 2,
+      "correction": "Sequential orchestration gives a predictable, ordered flow that is easy to test and debug. Concurrent would fail here because the tasks depend on each other."
+    },
+    {
+      "id": "azure-ai-003-21",
+      "category": "Multi-agent orchestration patterns",
+      "question": "Which pattern is most suitable for brainstorming and collaborative problem solving, where agents share a conversation and build on each other's answers?",
+      "options": [
+        "Sequential",
+        "Group chat",
+        "Concurrent",
+        "Handoff"
+      ],
+      "correctIndex": 1,
+      "correction": "In group chat orchestration all agents see the same conversation, and control shifts dynamically based on context. This works well for brainstorming and synthesis."
+    },
+    {
+      "id": "azure-ai-003-22",
+      "category": "Multi-agent orchestration patterns",
+      "question": "In which pattern does one agent transfer control to another agent when it reaches the limit of its expertise?",
+      "options": [
+        "Handoff orchestration",
+        "Concurrent orchestration",
+        "Sequential orchestration",
+        "Group chat orchestration"
+      ],
+      "correctIndex": 0,
+      "correction": "Handoff orchestration delegates by expertise. At any moment one agent owns the request, which suits role-based workflows such as a general agent passing work to a specialist."
+    },
+    {
+      "id": "azure-ai-003-23",
+      "category": "Multi-agent orchestration patterns",
+      "question": "Which pattern suits complex, open-ended problems where there is no fixed execution order and agents organize themselves?",
+      "options": [
+        "Sequential orchestration",
+        "Concurrent orchestration",
+        "Magentic orchestration",
+        "Handoff orchestration"
+      ],
+      "correctIndex": 2,
+      "correction": "Magentic orchestration is adaptive and emergent. It is meant for problems where the solution path can't be known in advance."
+    },
+    {
+      "id": "azure-ai-003-24",
+      "category": "Multi-agent orchestration patterns",
+      "question": "What is the first step in a unified orchestration workflow with Microsoft Agent Framework?",
+      "options": [
+        "Start a runtime to manage execution",
+        "Define your agents and describe their capabilities",
+        "Select and create an orchestration pattern",
+        "Publish the workflow to production"
+      ],
+      "correctIndex": 1,
+      "correction": "You first define the agents and what each can do. Then you select an orchestration pattern and start a runtime that manages execution."
+    },
+    {
+      "id": "azure-ai-003-25",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "A team builds an app that extracts the people, places and organizations mentioned in news articles so the articles can be indexed. Which capability should they use?",
+      "options": [
+        "Language detection",
+        "Named entity recognition",
+        "PII detection",
+        "Speech synthesis"
+      ],
+      "correctIndex": 1,
+      "correction": "Named entity recognition finds key entities and classifies them by type, such as person, organization or place. This is useful for indexing and searching."
+    },
+    {
+      "id": "azure-ai-003-26",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "You want to publish extracts of customer testimonials on a website, but must first remove personal details. What should you do?",
+      "options": [
+        "Use Azure Language in Foundry Tools to find and redact PII entities.",
+        "Use language detection and publish only the English testimonials.",
+        "Use a language model to invent new testimonials.",
+        "Translate the testimonials into another language."
+      ],
+      "correctIndex": 0,
+      "correction": "PII detection finds sensitive data such as names, account numbers, email addresses and phone numbers. It can be redacted before the text is shared. Language detection only identifies the language."
+    },
+    {
+      "id": "azure-ai-003-27",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "Which of the following is required to connect to the Text Analytics API with a TextAnalyticsClient?",
+      "options": [
+        "A Foundry resource endpoint and credentials, such as an API key or Microsoft Entra ID",
+        "A local GPU",
+        "A custom model trained on the user's documents",
+        "A speech recording"
+      ],
+      "correctIndex": 0,
+      "correction": "You supply the endpoint and credentials, then call the function for your task. The request contains one or more documents, and the response contains one task-specific result per document."
+    },
+    {
+      "id": "azure-ai-003-28",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "What is the primary role of the Azure Language MCP server?",
+      "options": [
+        "To train custom language models for agents",
+        "To expose Azure Language text analysis capabilities as MCP tools for agents",
+        "To deploy large language models in a subscription",
+        "To replace the agent's instructions"
+      ],
+      "correctIndex": 1,
+      "correction": "The MCP server hides the details of calling Azure Language. The agent needs no custom code for each capability."
+    },
+    {
+      "id": "azure-ai-003-29",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "How does an agent decide which Azure Language MCP tool to call for a user's prompt?",
+      "options": [
+        "The developer writes routing logic for every prompt.",
+        "The agent matches the prompt against the tool descriptions received from the MCP server.",
+        "The MCP server analyzes the prompt and routes it automatically.",
+        "The tool is chosen at random."
+      ],
+      "correctIndex": 1,
+      "correction": "The agent determines the task, checks the available MCP tools for the best match, and calls it through the MCP client. Clear agent instructions on when to use the tool help this choice."
+    },
+    {
+      "id": "azure-ai-003-30",
+      "category": "Text analysis, the Azure Language MCP server and speech",
+      "question": "In an application using speech-capable generative AI models, which description is correct?",
+      "options": [
+        "A transcription model takes text as input and returns audio.",
+        "A speech synthesis model takes binary audio as input and returns text.",
+        "A transcription model takes binary audio data as input and returns transcribed text, while a speech synthesis model takes text and returns audio data.",
+        "Both model types only take images as input."
+      ],
+      "correctIndex": 2,
+      "correction": "Models such as gpt-4o-transcribe turn speech into text, and models such as gpt-4o-tts turn text into speech. Together they let an application listen and speak. Both can be found in the Foundry model catalog by filtering on capability."
+    }
+  ]
+}
